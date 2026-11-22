@@ -1,25 +1,6 @@
-name: Publish to Instagram via Buffer
+name: Publish to Instagram via Buffer (Legacy Single-Image)
 
 on:
-  schedule:
-    # 12:00 PM ET
-    - cron: '0 17 * * *'
-    # 8:00 PM ET
-    - cron: '0 1 * * *'
-    # Thu 8:30 AM ET
-    - cron: '30 13 * * 4'
-    # Fri 7:00 PM ET (00:00 UTC Sat)
-    - cron: '0 0 * * 6'
-    # Sat 11:00 AM ET
-    - cron: '0 16 * * 6'
-    # Sun 8:30 PM ET (01:30 UTC Mon)
-    - cron: '30 1 * * 1'
-    # Wed Dec 2 6:00 PM ET
-    - cron: '0 23 * * 3'
-  push:
-    paths:
-      - '.github/workflows/publish_buffer.yml'
-      - 'staging/manifest_*.json'
   workflow_dispatch:
 
 jobs:
